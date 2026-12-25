@@ -1,3 +1,5 @@
+-- by @viunze on tiktok
+
 local L = {}
 SOURCE = (debug.info and debug.info(1, "s")) or nil
 if not SOURCE and typeof(getscriptbytecode) == "function" then
@@ -2989,6 +2991,3 @@ task.spawn(function()
         end)
     end
 end)
-
-notify("PinatHub", "Loaded. All features ready.", 5)
-print("[PinatHub] Loaded. Auto farm wired to EggGame remotes.")
